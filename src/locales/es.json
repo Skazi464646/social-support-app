@@ -1,0 +1,34 @@
+{
+  "app": {
+    "title": "Aplicación de Apoyo Social",
+    "welcome": "Bienvenido al Apoyo Social",
+    "description": "Una plataforma para el apoyo y la conexión comunitaria"
+  },
+  "navigation": {
+    "home": "Inicio",
+    "support": "Apoyo",
+    "community": "Comunidad",
+    "profile": "Perfil"
+  },
+  "buttons": {
+    "login": "Iniciar Sesión",
+    "logout": "Cerrar Sesión",
+    "signup": "Registrarse",
+    "submit": "Enviar",
+    "cancel": "Cancelar",
+    "save": "Guardar"
+  },
+  "forms": {
+    "email": "Correo Electrónico",
+    "password": "Contraseña",
+    "confirmPassword": "Confirmar Contraseña",
+    "firstName": "Nombre",
+    "lastName": "Apellido"
+  },
+  "messages": {
+    "loading": "Cargando...",
+    "error": "Ocurrió un error",
+    "success": "Operación completada exitosamente",
+    "noData": "No hay datos disponibles"
+  }
+}

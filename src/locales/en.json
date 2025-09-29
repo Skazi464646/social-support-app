@@ -1,0 +1,34 @@
+{
+  "app": {
+    "title": "Social Support App",
+    "welcome": "Welcome to Social Support",
+    "description": "A platform for community support and connection"
+  },
+  "navigation": {
+    "home": "Home",
+    "support": "Support",
+    "community": "Community",
+    "profile": "Profile"
+  },
+  "buttons": {
+    "login": "Login",
+    "logout": "Logout",
+    "signup": "Sign Up",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "save": "Save"
+  },
+  "forms": {
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "firstName": "First Name",
+    "lastName": "Last Name"
+  },
+  "messages": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "success": "Operation completed successfully",
+    "noData": "No data available"
+  }
+}
